@@ -1,0 +1,4 @@
+TinyASR by dkaraush, https://github.com/dkaraush/tinyasr (Apache-2.0)
+WASM and speech models from https://dkaraush.github.io/tinyasr/
+worker.js and ../pcm.js adapted for Chrome tab capture and streaming recognition.
+Silero VAD, https://github.com/snakers4/silero-vad (MIT, see SILERO-LICENSE).
